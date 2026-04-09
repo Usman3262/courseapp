@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- STEP 1 & 9: AndroidManifest - Declares all 7 Activities and navigation flow -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Permission for internet (optional, for future API use) -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.CourseApp"
+        tools:targetApi="31">
+
+        <!-- STEP 2: SplashActivity - Launcher/Entry point -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.CourseApp.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- STEP 3: LoginActivity - User authentication -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false" />
+
+        <!-- STEP 4: HomeActivity - Main dashboard -->
+        <activity
+            android:name=".HomeActivity"
+            android:exported="false" />
+
+        <!-- STEP 5: CourseListActivity - RecyclerView of all courses -->
+        <activity
+            android:name=".CourseListActivity"
+            android:exported="false" />
+
+        <!-- STEP 6: CourseDetailActivity - Single course details -->
+        <activity
+            android:name=".CourseDetailActivity"
+            android:exported="false" />
+
+        <!-- STEP 7: EnrollActivity - Enrollment form with validation -->
+        <activity
+            android:name=".EnrollActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- STEP 8: ProfileActivity - User profile and settings -->
+        <activity
+            android:name=".ProfileActivity"
+            android:exported="false" />
+
+        <!-- STEP 9: SignupActivity - User registration -->
+        <activity
+            android:name=".SignupActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+    </application>
+</manifest>
